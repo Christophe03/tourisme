@@ -1,0 +1,550 @@
+<!DOCTYPE html><html lang="fr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Terres du Mali — Voyages &amp; Loisirs sur mesure au Mali</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="3ee630699af1c09e===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#C76D45',
+        'light-primary': '#023625',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1F4D3A',
+        'light-on-primary-container': '#8DBDA4',
+        'light-secondary': '#974823',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FE996E',
+        'light-on-secondary-container': '#76300C',
+        'light-tertiary': '#4C2121',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#673736',
+        'light-on-tertiary-container': '#E3A29F',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FCF9F4',
+        'light-on-background': '#1C1C19',
+        'light-surface': '#FCF9F4',
+        'light-surface-dim': '#DCDAD5',
+        'light-surface-bright': '#FCF9F4',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F6F3EE',
+        'light-surface-container': '#F0EDE9',
+        'light-surface-container-high': '#EBE8E3',
+        'light-surface-container-highest': '#E5E2DD',
+        'light-on-surface': '#1C1C19',
+        'light-surface-variant': '#DCE5DE',
+        'light-on-surface-variant': '#414944',
+        'light-outline': '#717973',
+        'light-outline-variant': '#C0C9C2',
+        'light-inverse-surface': '#31302D',
+        'light-inverse-on-surface': '#F3F0EB',
+        'light-inverse-primary': '#A1D1B8',
+        'dark-primary': '#A1D1B8',
+        'dark-on-primary': '#053826',
+        'dark-primary-container': '#1F4D3A',
+        'dark-on-primary-container': '#8DBDA4',
+        'dark-secondary': '#FFB597',
+        'dark-on-secondary': '#591D00',
+        'dark-secondary-container': '#7B330F',
+        'dark-on-secondary-container': '#FFA179',
+        'dark-tertiary': '#FAB5B3',
+        'dark-on-tertiary': '#4F2323',
+        'dark-tertiary-container': '#673736',
+        'dark-on-tertiary-container': '#E3A29F',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#131411',
+        'dark-on-background': '#E5E2DD',
+        'dark-surface': '#131411',
+        'dark-surface-dim': '#131411',
+        'dark-surface-bright': '#3A3936',
+        'dark-surface-container-lowest': '#0E0E0C',
+        'dark-surface-container-low': '#1C1C19',
+        'dark-surface-container': '#20201D',
+        'dark-surface-container-high': '#2A2A27',
+        'dark-surface-container-highest': '#353532',
+        'dark-on-surface': '#E5E2DD',
+        'dark-surface-variant': '#414944',
+        'dark-on-surface-variant': '#C0C9C2',
+        'dark-outline': '#8A938D',
+        'dark-outline-variant': '#414944',
+        'dark-inverse-surface': '#E5E2DD',
+        'dark-inverse-on-surface': '#31302D',
+        'dark-inverse-primary': '#3A6753',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '4px',
+        'md': '8px',
+        'lg': '12px',
+        'xl': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Lora"', 'sans-serif'],
+        'headline': ['"Lora"', 'sans-serif'],
+        'title': ['"Work Sans"', 'sans-serif'],
+        'body': ['"Work Sans"', 'sans-serif'],
+        'label': ['"Work Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-0.75px', fontWeight: '500' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.15px', fontWeight: '500' }],
+        'headline-md': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '500' }],
+        'headline-sm': ['22px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '300ms',
+        'surface-exit': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;family=Work+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body min-h-screen antialiased">
+
+  <!-- Header -->
+  <header class="sticky top-0 z-40 bg-light-surface border-b border-light-outline-variant">
+    <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between gap-6">
+      <a href="#top" class="flex items-center gap-2.5">
+        <span class="material-symbols-outlined text-light-primary text-headline-md" aria-hidden="true">explore</span>
+        <span data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface tracking-tight">Terres du Mali</span>
+      </a>
+
+      <nav aria-label="Navigation principale" class="flex items-center gap-8">
+        <a href="#circuits" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change">Circuits</a>
+        <a href="#destinations" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Destinations</a>
+        <a href="#galerie" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Galerie</a>
+        <a href="#blog" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Carnet</a>
+        <a href="#contact" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Contact</a>
+      </nav>
+
+      <div class="flex items-center gap-3">
+        <!-- COMPONENT: button-secondary -->
+        <a href="#contact" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-2 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface px-4 py-2.5 transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low">
+          <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">chat</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md">WhatsApp</span>
+        </a>
+        <!-- COMPONENT: button-primary -->
+        <a href="#circuits" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center rounded-full bg-light-primary text-light-on-primary px-5 py-2.5 transition-colors duration-state-change ease-state-change hover:bg-light-primary-container">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Réserver</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero plein écran avec barre de recherche -->
+    <section class="relative min-h-[620px] flex items-center justify-center overflow-hidden">
+      <img src="https://lh3.googleusercontent.com/aida/ALJJyrCWxsuyxI-PlS77bN7UIbgUlMzOmUTR_2lC9ESdmvN-uZNf4zZusa-g9cmOK5EiinE39zINkw8cb16eTMFHqiJD4kWDAtUthHfh96cuwVjR8fMGtzJka8qFFph3C8XBw2xxK1uyrRnM245UYh2UNTp6aWlqla4Tsu4f4bO5QyLViTCdGNxN83-ekRqKRiKom4GR5k7fkMg9ylgjwGwvh3Qa7Eni8aoEptCgwBZFrLhP4bFESA" alt="Grande Mosquée de Djenné et architecture soudano-sahélienne au Mali au coucher du soleil" class="absolute inset-0 w-full h-full object-cover" data-stitch-original-src="ebe4c9eb321630f2===../../images/mali_hero.jpg">
+      <div class="absolute inset-0 bg-gradient-to-b from-light-on-surface/60 via-light-on-surface/55 to-light-on-surface/75"></div>
+
+      <div class="relative z-10 max-w-5xl mx-auto px-6 py-20 w-full flex flex-col items-center text-center gap-8">
+        <div class="flex flex-col items-center gap-4 max-w-3xl">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-primary uppercase tracking-widest">Bamako · Djenné · Pays Dogon</span>
+          <!-- COMPONENT: typography-display -->
+          <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-headline text-display-lg text-light-on-primary text-balance">Le Mali, vécu au plus près des terres</h1>
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-primary max-w-2xl text-pretty">
+            Circuits accompagnés en petit groupe, croisières sur le fleuve Niger et séjours sur mesure au départ de Bamako.
+          </p>
+        </div>
+
+        <!-- COMPONENT: searchbar-standard -->
+        <form data-component-id="searchbar-standard" data-component-type="searchbar" data-component-variant="standard" role="search" class="w-full max-w-4xl bg-light-surface-container-lowest border border-light-outline-variant rounded-full p-2 pl-7 grid grid-cols-4 gap-3 items-center shadow-xl text-left">
+          <div class="flex flex-col border-r border-light-outline-variant pr-4">
+            <label for="hero-dest" data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Destination</label>
+            <input id="hero-dest" type="text" placeholder="Djenné, Bandiagara, Siby..." class="border-0 bg-transparent p-0 font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:ring-0">
+          </div>
+          <div class="flex flex-col border-r border-light-outline-variant pr-4">
+            <label for="hero-dates" data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Dates</label>
+            <input id="hero-dates" type="text" placeholder="14 – 20 novembre" class="border-0 bg-transparent p-0 font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:ring-0">
+          </div>
+          <div class="flex flex-col pr-2">
+            <label for="hero-guests" data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Voyageurs</label>
+            <input id="hero-guests" type="text" placeholder="2 adultes" class="border-0 bg-transparent p-0 font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:ring-0">
+          </div>
+          <button type="submit" class="inline-flex items-center justify-center gap-2 rounded-full bg-light-primary text-light-on-primary px-6 py-3.5 transition-colors duration-state-change ease-state-change hover:bg-light-primary-container">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">search</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Rechercher</span>
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Activités (puces de navigation thématique) -->
+    <section class="border-b border-light-outline-variant bg-light-surface-container-low">
+      <div class="max-w-7xl mx-auto px-6 py-5 flex items-center justify-between gap-4">
+        <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant whitespace-nowrap">Vos envies :</span>
+        <div class="flex items-center gap-3 overflow-x-auto" id="activity-chips">
+          <!-- COMPONENT: chip-filter-active -->
+          <button data-component-id="chip-filter-active" data-component-type="chip" data-component-variant="filter" aria-pressed="true" type="button" class="activity-chip inline-flex items-center gap-2 rounded-full bg-light-primary text-light-on-primary px-4 py-2 transition-colors duration-state-change ease-state-change whitespace-nowrap">
+            <span class="material-symbols-outlined text-body-md" aria-hidden="true">explore</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md">Tous les circuits</span>
+          </button>
+
+          <!-- COMPONENT: chip-action -->
+          <button data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" aria-pressed="false" type="button" class="activity-chip inline-flex items-center gap-2 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface px-4 py-2 transition-colors duration-state-change ease-state-change hover:bg-light-surface-container whitespace-nowrap">
+            <span class="material-symbols-outlined text-body-md text-light-primary" aria-hidden="true">directions_boat</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md">Fleuve Niger</span>
+          </button>
+
+          <button data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" aria-pressed="false" type="button" class="activity-chip inline-flex items-center gap-2 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface px-4 py-2 transition-colors duration-state-change ease-state-change hover:bg-light-surface-container whitespace-nowrap">
+            <span class="material-symbols-outlined text-body-md text-light-primary" aria-hidden="true">hiking</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md">Falaises &amp; Treks</span>
+          </button>
+
+          <button data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" aria-pressed="false" type="button" class="activity-chip inline-flex items-center gap-2 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface px-4 py-2 transition-colors duration-state-change ease-state-change hover:bg-light-surface-container whitespace-nowrap">
+            <span class="material-symbols-outlined text-body-md text-light-primary" aria-hidden="true">palette</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md">Artisanat &amp; Bogolan</span>
+          </button>
+
+          <button data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" aria-pressed="false" type="button" class="activity-chip inline-flex items-center gap-2 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface px-4 py-2 transition-colors duration-state-change ease-state-change hover:bg-light-surface-container whitespace-nowrap">
+            <span class="material-symbols-outlined text-body-md text-light-primary" aria-hidden="true">mosque</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md">Patrimoine UNESCO</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Circuits phares -->
+    <section id="circuits" class="max-w-7xl mx-auto px-6 py-20 flex flex-col gap-10">
+      <div class="flex items-end justify-between gap-6">
+        <div class="flex flex-col gap-2 max-w-2xl">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-light-secondary uppercase tracking-wider">Sélection du moment</span>
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface text-balance">Nos circuits accompagnés</h2>
+        </div>
+        <a href="#circuits" class="inline-flex items-center gap-2 font-label text-label-lg text-light-primary hover:text-light-primary-container transition-colors duration-state-change">
+          <span data-design-text-token="label-lg">Voir tous les circuits</span>
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+        </a>
+      </div>
+
+      <div class="grid grid-cols-3 gap-8 items-stretch">
+        <!-- Circuit 1 -->
+        <!-- COMPONENT: card-action -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="flex flex-col justify-between bg-light-surface-container-lowest border border-light-outline-variant rounded-sm overflow-hidden h-full">
+          <div>
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDsCD--K_MLIGCrJKhflXv-tf5uE96YWG4md_5VuLGz8vGMzq1mIvOSiNO0LdaV5xfcnCvsBhOuKphzt6mdYUAEzKcuTlaKfiEguay0N1GgWg-SK_ykRWaeCVV1h6A4YaFjy2XyrE_dQ5sSsuui-UsaSYK-yjbEJX_b0gvAG0O-Em1Bp5gF0cJKitrYkQCEvxjMDtxuZYmMHXuBKw5vsYRnvKk0FPtb2BQkG3AEshPKR_1gif_oojiLdX592g" alt="Falaise de Bandiagara et village traditionnel du Pays Dogon au Mali" class="w-full h-60 object-cover" data-stitch-original-src="19a6a997b6cc3faf===../../images/mali_circuit_dogon.jpg">
+            <div class="p-6 flex flex-col gap-2.5">
+              <header class="flex flex-col gap-1">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">5 jours / 4 nuits · Petit groupe</span>
+                <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">Falaises de Bandiagara &amp; Pays Dogon</h3>
+              </header>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant text-pretty">
+                Marche guidée le long de l&#39;escarpement, rencontre avec les artisans et nuits en campement traditionnel.
+              </p>
+            </div>
+          </div>
+          <footer class="px-6 pb-6 pt-4 border-t border-light-surface-container flex items-center justify-between gap-4">
+            <div class="flex flex-col">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">À partir de</span>
+              <span data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface tabular-nums">480 000 FCFA</span>
+            </div>
+            <button type="button" class="inline-flex items-center justify-center rounded-full bg-light-primary text-light-on-primary px-5 py-2.5 transition-colors duration-state-change ease-state-change hover:bg-light-primary-container">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Réserver</span>
+            </button>
+          </footer>
+        </article>
+
+        <!-- Circuit 2 -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="flex flex-col justify-between bg-light-surface-container-lowest border border-light-outline-variant rounded-sm overflow-hidden h-full">
+          <div>
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAOC8yaZzFHaBYSGIKioYYXmSwUAIAhSqtfnnV1ug3Ywqkbh1l67KXe6ASpr-lnFDb5qWzej1x2FCRBjso6OH4Hh5ajLd4EjSzuX0dbE9qI2zPoz8glPoGG3kVmAGYxqiUc0ZVT8T7FwB1HPmHtq8qPf7HZR1Ts6vAf9ZiNyeU3Ynzg-ozxk1KghiBHRBZ6LFWtWD1pJJtJCvSv20-VcBd41RTanfyFuI9XpooMrh0217f4LxkIWeqz1c_0Cg" alt="Pinasse traditionnelle sur le fleuve Niger au coucher du soleil" class="w-full h-60 object-cover" data-stitch-original-src="c0155bdfb05889b8===../../images/mali_circuit_niger.jpg">
+            <div class="p-6 flex flex-col gap-2.5">
+              <header class="flex flex-col gap-1">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">4 jours / 3 nuits · Fleuve Niger</span>
+                <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">Croisière en pinasse de Ségou à Mopti</h3>
+              </header>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant text-pretty">
+                Navigation paisible sur le Niger, escales dans les ateliers de poterie et bivouac sous les étoiles.
+              </p>
+            </div>
+          </div>
+          <footer class="px-6 pb-6 pt-4 border-t border-light-surface-container flex items-center justify-between gap-4">
+            <div class="flex flex-col">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">À partir de</span>
+              <span data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface tabular-nums">390 000 FCFA</span>
+            </div>
+            <button type="button" class="inline-flex items-center justify-center rounded-full bg-light-primary text-light-on-primary px-5 py-2.5 transition-colors duration-state-change ease-state-change hover:bg-light-primary-container">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Réserver</span>
+            </button>
+          </footer>
+        </article>
+
+        <!-- Circuit 3 -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="flex flex-col justify-between bg-light-surface-container-lowest border border-light-outline-variant rounded-sm overflow-hidden h-full">
+          <div>
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAjP7zfQEM-Gbapy7tHBpmVrASCyAKYYDf5oiEkl4zrIxtql1zCy86OTV02N5ggCprc49ETBLg0FLV-qQMcYrndXuusAQN2VKjEnvCVhYFELIhfU6J0Yeblwh3Ru16POHMQg1cpnyR2oyTOi293ygO_Gm9U3iQYpLD60kSrbykGeeS-NHpO66agyQIs4Ns1VdHQ8RqyxGGY3VDiiFSEWryRvCQIx3Yf52AyX2ZcVbwbQFvg32s2PxRHA49V1JM8Tw" alt="Architecture en terre et dunes aux portes de Tombouctou" class="w-full h-60 object-cover" data-stitch-original-src="de428730833e4ad4===../../images/mali_circuit_timbuktu.jpg">
+            <div class="p-6 flex flex-col gap-2.5">
+              <header class="flex flex-col gap-1">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">6 jours / 5 nuits · Désert &amp; Histoire</span>
+                <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">Aux portes de Tombouctou</h3>
+              </header>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant text-pretty">
+                Découverte des manuscrits anciens, architecture saharienne et méharée matinale avec nos guides locaux.
+              </p>
+            </div>
+          </div>
+          <footer class="px-6 pb-6 pt-4 border-t border-light-surface-container flex items-center justify-between gap-4">
+            <div class="flex flex-col">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">À partir de</span>
+              <span data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface tabular-nums">620 000 FCFA</span>
+            </div>
+            <button type="button" class="inline-flex items-center justify-center rounded-full bg-light-primary text-light-on-primary px-5 py-2.5 transition-colors duration-state-change ease-state-change hover:bg-light-primary-container">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Réserver</span>
+            </button>
+          </footer>
+        </article>
+      </div>
+    </section>
+
+    <!-- Destinations (grille asymétrique) -->
+    <section id="destinations" class="bg-light-surface-container-low py-20">
+      <div class="max-w-7xl mx-auto px-6 flex flex-col gap-10">
+        <div class="flex flex-col gap-2 max-w-2xl">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-light-secondary uppercase tracking-wider">Terres d&#39;exploration</span>
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface text-balance">Destinations emblématiques du Mali</h2>
+        </div>
+
+        <div class="grid grid-cols-12 gap-8 items-stretch">
+          <a href="#destinations" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="col-span-5 group flex flex-col justify-between bg-light-surface-container-lowest border border-light-outline-variant rounded-sm overflow-hidden transition-colors duration-state-change hover:border-light-primary">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDWtPdiGGE2TLcX3r1f1UowAFGIllIUCZykWsHn4IPpC3q73We5Cs6bRjFuoau5Hse3ysT501m-Q2qwZgkjLolLMnqX9F5Itj4s4UGMTQq7400zwAxLHuX0kbiD4KS944Pg92QELmD7zMPszN4N1W6hJM6BOXzbQdqBdryqGdF7lI_btXf1-T5bWZ0bVp-_6ZYiGC2Fv5tqn8V1VWps5nlFf9IKl6Ebf_uw9mnWF9jct0r8T3fVxEi-4Bvh" alt="Marché hebdomadaire sur la place de Djenné au Mali" class="w-full h-96 object-cover" data-stitch-original-src="087396dd838f5016===../../images/mali_dest_djenne.jpg">
+            <div class="p-6 flex items-center justify-between gap-4">
+              <header class="flex flex-col gap-1">
+                <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Djenné &amp; Delta intérieur</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">5 circuits culturels &amp; marchés</p>
+              </header>
+              <span class="material-symbols-outlined text-light-primary text-title-lg" aria-hidden="true">arrow_forward</span>
+            </div>
+          </a>
+
+          <a href="#destinations" data-component-id="card-interactive-wide" data-component-type="card" data-component-variant="interactive" class="col-span-7 group flex flex-col justify-between bg-light-surface-container-lowest border border-light-outline-variant rounded-sm overflow-hidden transition-colors duration-state-change hover:border-light-primary">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAgKKSM0DwDptZyVLoUJVtjs4iQ1Of5Lot92Zjw4lQPyXz0m3J7-EgtD-l68OYPHhLa6aXBbygAUexScRKJVEoG7qMWeSUhLE0w1nq1Vspup9enkYLeLr_GEbY0Km8vXAQHYL3ew-HTs--gksA5-5H8f_GtYW4QLYo8uZWNREgTFUeR4IY7iD9mDi7aEfQG86PXkZb4WByOvRy6H6HCzWCfI-aiIXtKBnfyoOFuFHtgB8ILUpAuiRr0" alt="Arche naturelle de Kamadjan à Siby dans les Monts Mandingues" class="w-full h-96 object-cover" data-stitch-original-src="45e67737759c6c0c===../../images/mali_dest_siby.jpg">
+            <div class="p-6 flex items-center justify-between gap-4">
+              <header class="flex flex-col gap-1">
+                <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Siby &amp; Monts Mandingues</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">4 circuits nature, grottes &amp; randonnée</p>
+              </header>
+              <span class="material-symbols-outlined text-light-primary text-title-lg" aria-hidden="true">arrow_forward</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Témoignages -->
+    <section class="max-w-7xl mx-auto px-6 py-20 flex flex-col gap-10">
+      <div class="flex flex-col gap-2 max-w-2xl">
+        <span data-design-text-token="label-md" class="font-label text-label-md text-light-secondary uppercase tracking-wider">Paroles de voyageurs</span>
+        <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface text-balance">Ils ont voyagé avec Terres du Mali</h2>
+      </div>
+
+      <div class="grid grid-cols-2 gap-8">
+        <blockquote class="bg-light-surface-container-lowest border border-light-outline-variant rounded-sm p-8 flex flex-col justify-between gap-6">
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface text-pretty">
+            « Tout était dosé avec justesse : le rythme des marches le long de la falaise de Bandiagara, les repas partagés au village et la bienveillance de notre guide Amadou. »
+          </p>
+          <footer class="flex items-center justify-between border-t border-light-surface-container pt-4">
+            <div class="flex flex-col">
+              <cite data-design-text-token="title-md" class="font-title text-title-md not-italic text-light-on-surface">Aminata &amp; Moussa Traoré</cite>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Dakar · Circuit Pays Dogon (novembre)</span>
+            </div>
+            <span class="material-symbols-outlined text-light-secondary" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">format_quote</span>
+          </footer>
+        </blockquote>
+
+        <blockquote class="bg-light-surface-container-lowest border border-light-outline-variant rounded-sm p-8 flex flex-col justify-between gap-6">
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface text-pretty">
+            « La traversée en pinasse sur le fleuve Niger entre Ségou et Mopti reste notre plus beau souvenir. L&#39;organisation par WhatsApp avant le départ était simple et rassurante. »
+          </p>
+          <footer class="flex items-center justify-between border-t border-light-surface-container pt-4">
+            <div class="flex flex-col">
+              <cite data-design-text-token="title-md" class="font-title text-title-md not-italic text-light-on-surface">Nadia &amp; Karim Diallo</cite>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Abidjan · Croisière Fleuve Niger</span>
+            </div>
+            <span class="material-symbols-outlined text-light-secondary" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">format_quote</span>
+          </footer>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- Galerie -->
+    <section id="galerie" class="bg-light-surface-container-low py-20">
+      <div class="max-w-7xl mx-auto px-6 flex flex-col gap-10">
+        <div class="flex items-end justify-between gap-6">
+          <div class="flex flex-col gap-2">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-secondary uppercase tracking-wider">Instants capturés</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface">Galerie du Mali</h2>
+          </div>
+          <a href="#galerie" class="inline-flex items-center gap-2 font-label text-label-lg text-light-primary hover:text-light-primary-container transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Explorer la galerie</span>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+          </a>
+        </div>
+
+        <div class="grid grid-cols-4 gap-4">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDT6aH9R961Jpe3QIooLUgtClYwZbWFpUU2pok0-fLjvOlCiaY1OePx3EE59taqK2acCIyIqDffOHt-mF3ppvMomMJhEwCXf2TVY11LesyAV9MxJ4E3BIKBrF738tyLYQQiZg-uIrRe957jkhVhtWsRNl-1BrNA9kWpOLhG4IsydtUGkcJGJs0N3o1F-16nnH4NnYPF9MxPYftXYVPWKDq6pmXRLN8-8TrT1DZc7pHGUvawfgW3YS-SnYpxfk_o" alt="Tissus bogolan et poteries artisanales à Ségou" class="w-full h-72 object-cover rounded-sm" data-stitch-original-src="54e3c74d9a131d82===../../images/mali_gallery_bogolan.jpg">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDx2c9Y_iC2wQSKfPIhRqqBwTSm26bxbkLHK_6CSVQtfJFkXrFTYbanKjGJ-sflO1G01l_TWdRxoP_6QTBj5r5OYBlTPHp6QSOfWhODi2KBpW7yITRnmIWrhM0m5Ah_nywLAReo8IeH0UCcDhv9wZso7LayeNsgq36G3j5TE7Lj0TPxjlV0MNmyTVl2jaUFGAaYyLKrM0hlzSra8eFd3iijFHzEQPAj-KfeetDKPBtUsJuQsCDpB7Sf0GLa4CCw" alt="Vallée du fleuve Niger et collines de Bamako au crépuscule" class="w-full h-72 object-cover rounded-sm" data-stitch-original-src="64995091cf49fa7c===../../images/mali_gallery_bamako.jpg">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDsCD--K_MLIGCrJKhflXv-tf5uE96YWG4md_5VuLGz8vGMzq1mIvOSiNO0LdaV5xfcnCvsBhOuKphzt6mdYUAEzKcuTlaKfiEguay0N1GgWg-SK_ykRWaeCVV1h6A4YaFjy2XyrE_dQ5sSsuui-UsaSYK-yjbEJX_b0gvAG0O-Em1Bp5gF0cJKitrYkQCEvxjMDtxuZYmMHXuBKw5vsYRnvKk0FPtb2BQkG3AEshPKR_1gif_oojiLdX592g" alt="Architecture traditionnelle du Pays Dogon" class="w-full h-72 object-cover rounded-sm" data-stitch-original-src="19a6a997b6cc3faf===../../images/mali_circuit_dogon.jpg">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrAOC8yaZzFHaBYSGIKioYYXmSwUAIAhSqtfnnV1ug3Ywqkbh1l67KXe6ASpr-lnFDb5qWzej1x2FCRBjso6OH4Hh5ajLd4EjSzuX0dbE9qI2zPoz8glPoGG3kVmAGYxqiUc0ZVT8T7FwB1HPmHtq8qPf7HZR1Ts6vAf9ZiNyeU3Ynzg-ozxk1KghiBHRBZ6LFWtWD1pJJtJCvSv20-VcBd41RTanfyFuI9XpooMrh0217f4LxkIWeqz1c_0Cg" alt="Navigation en pinasse sur le fleuve Niger" class="w-full h-72 object-cover rounded-sm" data-stitch-original-src="c0155bdfb05889b8===../../images/mali_circuit_niger.jpg">
+        </div>
+      </div>
+    </section>
+
+    <!-- Blog / Carnet de route -->
+    <section id="blog" class="max-w-7xl mx-auto px-6 py-20 flex flex-col gap-10">
+      <div class="flex flex-col gap-2 max-w-2xl">
+        <span data-design-text-token="label-md" class="font-label text-label-md text-light-secondary uppercase tracking-wider">Carnet de route</span>
+        <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface">Récits &amp; conseils de nos guides</h2>
+      </div>
+
+      <div class="grid grid-cols-3 gap-8 items-stretch">
+        <!-- COMPONENT: card-elevated -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="flex flex-col bg-light-surface-container-lowest border border-light-outline-variant rounded-sm overflow-hidden h-full">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrB_892uPNMhPNA_rpqvf2JqciDz04pcnWL59j4v3UGKiMPwgCcIlyQKeVRSkpbL2ZgL6Me1JyuWfh-tvxns5Scuy-81O7KlZudTHOONPSNWQJ4MA9fKW6IRgTJZnIZnGucZy11gqlby_erN4zyHh7yQ6pFCuH1QlfTKL6R7_GSDUNTj6CzimGSukMA36H7StkQCgpFlGctX8Nj_9wKtiqAQAz0HSTxpf31cZcH0ZdGJ7OTOqxojQeT4nps" alt="Kora traditionnelle dans une cour à Bamako" class="w-full h-52 object-cover" data-stitch-original-src="6112b8034efd5b4c===../../images/mali_blog_music.jpg">
+          <div class="p-6 flex flex-col gap-3">
+            <header class="flex flex-col gap-1">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-secondary uppercase tracking-wider">Culture &amp; Musique</span>
+              <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">Soirées acoustiques à Bamako</h3>
+            </header>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant text-pretty">
+              Nos adresses favorites pour écouter les maîtres de la kora et découvrir la scène musicale malienne.
+            </p>
+          </div>
+        </article>
+
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="flex flex-col bg-light-surface-container-lowest border border-light-outline-variant rounded-sm overflow-hidden h-full">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrB8itqj123syNaAxCXL1GDrDFHodE6zuA2wauZXDYjUtVwGmErUOmvtcb0M8g5HFV-pb-JNNx4Zrwf6YH1neIczEUnxXTdJux7L4Dg7dzVd76z7j1N-OaTDsNRG57__otls3amMemHyr5GKPAm_4Og8bOSgxTYrcV3k4NK-5HUZ-bugy7bn5VVvOpmVrbNHZV1lOSJGZuV1JYVl-6D4Y7UqZavs2gjU-oK5-4jBenlEPm9v15io-YvH" alt="Service traditionnel du thé attaya malien" class="w-full h-52 object-cover" data-stitch-original-src="3e0cb37ec4f83639===../../images/mali_blog_tea.jpg">
+          <div class="p-6 flex flex-col gap-3">
+            <header class="flex flex-col gap-1">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-secondary uppercase tracking-wider">Hospitalité</span>
+              <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">L&#39;art du thé attaya en voyage</h3>
+            </header>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant text-pretty">
+              Trois tournées de thé vert à la menthe pour prendre le temps de la rencontre dans chaque village traversé.
+            </p>
+          </div>
+        </article>
+
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="flex flex-col bg-light-surface-container-lowest border border-light-outline-variant rounded-sm overflow-hidden h-full">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrAgKKSM0DwDptZyVLoUJVtjs4iQ1Of5Lot92Zjw4lQPyXz0m3J7-EgtD-l68OYPHhLa6aXBbygAUexScRKJVEoG7qMWeSUhLE0w1nq1Vspup9enkYLeLr_GEbY0Km8vXAQHYL3ew-HTs--gksA5-5H8f_GtYW4QLYo8uZWNREgTFUeR4IY7iD9mDi7aEfQG86PXkZb4WByOvRy6H6HCzWCfI-aiIXtKBnfyoOFuFHtgB8ILUpAuiRr0" alt="Arche naturelle de Kamadjan à Siby" class="w-full h-52 object-cover" data-stitch-original-src="45e67737759c6c0c===../../images/mali_dest_siby.jpg">
+          <div class="p-6 flex flex-col gap-3">
+            <header class="flex flex-col gap-1">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-secondary uppercase tracking-wider">Itinéraires</span>
+              <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">Randonner à Siby depuis Bamako</h3>
+            </header>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant text-pretty">
+              Tout ce qu&#39;il faut préparer pour une escapade d&#39;une journée entre falaises mandingues et cascades.
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact avec WhatsApp -->
+    <section id="contact" class="bg-light-primary text-light-on-primary py-20">
+      <div class="max-w-7xl mx-auto px-6 grid grid-cols-12 gap-12 items-center">
+        <div class="col-span-7 flex flex-col gap-4">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-primary-container uppercase tracking-wider">Conseil personnalisé à Bamako</span>
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-primary text-balance">
+            Préparons votre prochain séjour au Mali
+          </h2>
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-primary-container max-w-xl text-pretty">
+            Une question sur un circuit, une saison ou un voyage sur mesure ? Notre équipe basée à Bamako vous répond directement sur WhatsApp.
+          </p>
+        </div>
+        <div class="col-span-5 flex flex-col items-start gap-4 bg-light-primary-container p-8 rounded-sm">
+          <!-- COMPONENT: button-with-icon -->
+          <a href="https://wa.me/22320220000" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="w-full inline-flex items-center justify-center gap-2.5 rounded-full bg-light-surface-container-lowest text-light-primary px-6 py-3.5 transition-colors duration-state-change hover:bg-light-surface-container-low">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Écrire sur WhatsApp</span>
+          </a>
+          <div class="flex flex-col gap-1 pt-2">
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-primary">Avenue de l&#39;Indépendance, ACI 2000, Bamako</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-primary-container">Du lundi au samedi · 8h30 – 18h00 · +223 20 22 45 60</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-light-surface-container-low border-t border-light-outline-variant py-12">
+    <div class="max-w-7xl mx-auto px-6 flex items-center justify-between gap-6">
+      <div class="flex items-center gap-2">
+        <span class="material-symbols-outlined text-light-primary" aria-hidden="true">explore</span>
+        <span data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface">Terres du Mali · Bamako</span>
+      </div>
+      <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+        © 2026 Terres du Mali Tourisme &amp; Loisirs. Tous droits réservés.
+      </p>
+      <div class="flex items-center gap-6">
+        <a href="#circuits" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary">Circuits</a>
+        <a href="#destinations" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary">Destinations</a>
+        <a href="#contact" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.querySelectorAll('.activity-chip').forEach((chip) => {
+      chip.addEventListener('click', () => {
+        document.querySelectorAll('.activity-chip').forEach((other) => {
+          other.setAttribute('aria-pressed', 'false');
+          other.className = 'activity-chip inline-flex items-center gap-2 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface px-4 py-2 transition-colors duration-state-change ease-state-change hover:bg-light-surface-container whitespace-nowrap';
+          const icon = other.querySelector('.material-symbols-outlined');
+          if (icon) icon.classList.add('text-light-primary');
+        });
+        chip.setAttribute('aria-pressed', 'true');
+        chip.className = 'activity-chip inline-flex items-center gap-2 rounded-full bg-light-primary text-light-on-primary px-4 py-2 transition-colors duration-state-change ease-state-change whitespace-nowrap';
+        const icon = chip.querySelector('.material-symbols-outlined');
+        if (icon) icon.classList.remove('text-light-primary');
+      });
+    });
+  </script>
+
+
+</body></html>

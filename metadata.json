@@ -1,0 +1,6 @@
+{
+  "name": "Terres du Mali",
+  "description": "Voyages et loisirs sur mesure au Mali — circuits accompagnés, croisières sur le fleuve Niger et séjours culturels au départ de Bamako.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

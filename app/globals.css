@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+@theme {
+  --color-accent: #C76D45;
+  --color-light-primary: #023625;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #1F4D3A;
+  --color-light-on-primary-container: #8DBDA4;
+  --color-light-secondary: #974823;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #FE996E;
+  --color-light-on-secondary-container: #76300C;
+  --color-light-tertiary: #4C2121;
+  --color-light-on-tertiary: #FFFFFF;
+  --color-light-tertiary-container: #673736;
+  --color-light-on-tertiary-container: #E3A29F;
+  --color-light-error: #BA1A1A;
+  --color-light-on-error: #FFFFFF;
+  --color-light-error-container: #FFDAD6;
+  --color-light-on-error-container: #93000A;
+  --color-light-background: #FCF9F4;
+  --color-light-on-background: #1C1C19;
+  --color-light-surface: #FCF9F4;
+  --color-light-surface-dim: #DCDAD5;
+  --color-light-surface-bright: #FCF9F4;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #F6F3EE;
+  --color-light-surface-container: #F0EDE9;
+  --color-light-surface-container-high: #EBE8E3;
+  --color-light-surface-container-highest: #E5E2DD;
+  --color-light-on-surface: #1C1C19;
+  --color-light-surface-variant: #DCE5DE;
+  --color-light-on-surface-variant: #414944;
+  --color-light-outline: #717973;
+  --color-light-outline-variant: #C0C9C2;
+  --color-light-inverse-surface: #31302D;
+  --color-light-inverse-on-surface: #F3F0EB;
+  --color-light-inverse-primary: #A1D1B8;
+
+  --font-display: var(--font-lora), Georgia, serif;
+  --font-headline: var(--font-lora), Georgia, serif;
+  --font-title: var(--font-work-sans), system-ui, sans-serif;
+  --font-body: var(--font-work-sans), system-ui, sans-serif;
+  --font-label: var(--font-work-sans), system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+
+  body {
+    background-color: #FCF9F4;
+    color: #1C1C19;
+  }
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
